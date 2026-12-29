@@ -1,0 +1,6 @@
+Noto Nastaliq Urdu
+SIL Open Font License 1.1
+https://openfontlicense.org
+
+Quran word script: https://qul.tarteel.ai/resources/quran-script/59
+Downloaded through QUL, Tarteel. QUL displays no copyright information for the word script; status unknown.

@@ -164,7 +164,9 @@
       "zip_file_name": "ayah-recitation-maher-al-mu-aiqly-murattal-hafs-948.json.zip",
       "segments_file_name": "segments.json",
       "every_ayah_folder": "Maher_AlMuaiqly_64kbps",
-      "has_word_timings": true
+      "has_word_timings": true,
+      "segments_sha256": "a3222f36a45fe2f4a8667422903dd5a5c070d8d74fe707194e20dde930e4499f",
+      "surah_sha256": "a84ba3a726cfca8cdfb95b6d0cb5cf9ae36511c7c8b26db54bc3512991913087"
     },
     {
       "id": "dosari",
@@ -1744,6 +1746,24 @@
           "url": "images/share_cards/adhkar_evening_wide_v3.png"
         }
       ]
+    }
+  ],
+  "quran_scripts": [
+    {
+      "id": "indopak_nastaleeq",
+      "name": "مصحف IndoPak بخط Nastaleeq",
+      "source_url": "https://qul.tarteel.ai/resources/quran-script/59",
+      "package_url": "mushaf/formats/indopak_nastaleeq.zip",
+      "sha256": "9f68df97220049c98b784d3845853885b1269cabc198096381df493a53ccd653",
+      "size_bytes": 2013703
+    },
+    {
+      "id": "digital_khatt_indopak",
+      "name": "مصحف IndoPak بخط Digital Khatt",
+      "source_url": "https://qul.tarteel.ai/resources/quran-script/565",
+      "package_url": "mushaf/formats/digital_khatt_indopak.zip",
+      "sha256": "5c1b37c9ec6a9cf80fce325e6ce1069b2a75fd723f1101318266d61c9cfaa883",
+      "size_bytes": 2044360
     }
   ]
 }
